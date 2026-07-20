@@ -1,0 +1,442 @@
+{
+  "total_leads_compra": 106134,
+  "total_convertidos": 5020,
+  "tasa_global_pct": 4.73,
+  "con_vpp_si": 3735,
+  "pct_vpp_si_sobre_convertidos": 74.4,
+  "metodo_match": {
+    "RUT": 320,
+    "Telefono": 3897,
+    "Correo": 803
+  },
+  "por_mes": [
+    {
+      "mes": "Enero",
+      "total": 29020,
+      "convertidos": 1257,
+      "tasa_pct": 4.33
+    },
+    {
+      "mes": "Febrero",
+      "total": 19447,
+      "convertidos": 966,
+      "tasa_pct": 4.97
+    },
+    {
+      "mes": "Marzo",
+      "total": 18985,
+      "convertidos": 1011,
+      "tasa_pct": 5.33
+    },
+    {
+      "mes": "Abril",
+      "total": 16527,
+      "convertidos": 783,
+      "tasa_pct": 4.74
+    },
+    {
+      "mes": "Mayo",
+      "total": 12493,
+      "convertidos": 629,
+      "tasa_pct": 5.03
+    },
+    {
+      "mes": "Junio",
+      "total": 9662,
+      "convertidos": 374,
+      "tasa_pct": 3.87
+    }
+  ],
+  "etapa_venta_asociada": {
+    "Cotización": 2185,
+    "Cancelado": 929,
+    "Entrega": 793,
+    "Negociación": 705,
+    "Facturado": 389,
+    "Centralización de pagos": 18,
+    "Validación Comercial": 1
+  },
+  "dias_a_conversion": {
+    "mediana": 8.0,
+    "promedio": 25.607370517928288,
+    "p90": 84.0
+  },
+  "por_categoria_cliente": [
+    {
+      "categoria": "Muy Alta",
+      "total": 25025,
+      "convertidos": 1135,
+      "tasa_pct": 4.54,
+      "con_vpp_si": 913,
+      "pct_del_total_leads": 23.6
+    },
+    {
+      "categoria": "Alta",
+      "total": 14656,
+      "convertidos": 761,
+      "tasa_pct": 5.19,
+      "con_vpp_si": 582,
+      "pct_del_total_leads": 13.8
+    },
+    {
+      "categoria": "Media Alta",
+      "total": 9687,
+      "convertidos": 492,
+      "tasa_pct": 5.08,
+      "con_vpp_si": 389,
+      "pct_del_total_leads": 9.1
+    },
+    {
+      "categoria": "Media",
+      "total": 9205,
+      "convertidos": 509,
+      "tasa_pct": 5.53,
+      "con_vpp_si": 383,
+      "pct_del_total_leads": 8.7
+    },
+    {
+      "categoria": "Media Baja",
+      "total": 4003,
+      "convertidos": 214,
+      "tasa_pct": 5.35,
+      "con_vpp_si": 156,
+      "pct_del_total_leads": 3.8
+    },
+    {
+      "categoria": "Baja",
+      "total": 1436,
+      "convertidos": 96,
+      "tasa_pct": 6.69,
+      "con_vpp_si": 72,
+      "pct_del_total_leads": 1.4
+    },
+    {
+      "categoria": "Muy Baja",
+      "total": 6695,
+      "convertidos": 354,
+      "tasa_pct": 5.29,
+      "con_vpp_si": 279,
+      "pct_del_total_leads": 6.3
+    },
+    {
+      "categoria": "Oferta en vivo",
+      "total": 35246,
+      "convertidos": 1414,
+      "tasa_pct": 4.01,
+      "con_vpp_si": 935,
+      "pct_del_total_leads": 33.2
+    },
+    {
+      "categoria": "Sin dato",
+      "total": 181,
+      "convertidos": 45,
+      "tasa_pct": 24.86,
+      "con_vpp_si": 26,
+      "pct_del_total_leads": 0.2
+    }
+  ],
+  "por_urgencia_venta": [
+    {
+      "urgencia": "Inmediatamente",
+      "total": 62813,
+      "convertidos": 3060,
+      "tasa_pct": 4.87,
+      "con_vpp_si": 2272,
+      "pct_del_total_leads": 59.2
+    },
+    {
+      "urgencia": "El próximo mes",
+      "total": 16628,
+      "convertidos": 834,
+      "tasa_pct": 5.02,
+      "con_vpp_si": 590,
+      "pct_del_total_leads": 15.7
+    },
+    {
+      "urgencia": "En unos meses más",
+      "total": 4465,
+      "convertidos": 177,
+      "tasa_pct": 3.96,
+      "con_vpp_si": 145,
+      "pct_del_total_leads": 4.2
+    },
+    {
+      "urgencia": "Solo estoy cotizando",
+      "total": 19959,
+      "convertidos": 739,
+      "tasa_pct": 3.7,
+      "con_vpp_si": 564,
+      "pct_del_total_leads": 18.8
+    },
+    {
+      "urgencia": "Sin dato",
+      "total": 2269,
+      "convertidos": 210,
+      "tasa_pct": 9.26,
+      "con_vpp_si": 164,
+      "pct_del_total_leads": 2.1
+    }
+  ],
+  "doble_valor_alta_muy_alta": {
+    "total_leads": 39681,
+    "convertidos": 1896,
+    "tasa_pct": 4.78,
+    "con_vpp_si": 1495
+  },
+  "resultado_venta": [
+    {
+      "resultado": "Oportunidad abierta, no concretada",
+      "leads": 3838,
+      "con_vpp_si": 3139,
+      "pct_de_convertidos": 76.5,
+      "pct_del_total_leads": 3.616
+    },
+    {
+      "resultado": "Venta concretada",
+      "leads": 1182,
+      "con_vpp_si": 596,
+      "pct_de_convertidos": 23.5,
+      "pct_del_total_leads": 1.114
+    }
+  ],
+  "tasa_venta_real_pct": 1.11,
+  "nuevos_vs_usados_ventas_concretadas": [
+    {
+      "linea": "NUEVOS",
+      "autos_vendidos": 515,
+      "con_vpp_si": 273,
+      "pct_de_ventas_concretadas": 43.6,
+      "con_financiamiento_si": 401,
+      "pct_vpp_dentro_linea": 53.0,
+      "pct_financiamiento_dentro_linea": 77.9
+    },
+    {
+      "linea": "USADOS",
+      "autos_vendidos": 667,
+      "con_vpp_si": 323,
+      "pct_de_ventas_concretadas": 56.4,
+      "con_financiamiento_si": 289,
+      "pct_vpp_dentro_linea": 48.4,
+      "pct_financiamiento_dentro_linea": 43.3
+    }
+  ],
+  "total_ventas_concretadas": 1182,
+  "nuevos_vs_usados_oportunidades": [
+    {
+      "linea": "NUEVOS",
+      "oportunidades": 2236,
+      "con_vpp_si": 1656,
+      "pct_de_oportunidades": 44.5
+    },
+    {
+      "linea": "USADOS",
+      "oportunidades": 2784,
+      "con_vpp_si": 2079,
+      "pct_de_oportunidades": 55.5
+    }
+  ],
+  "categoria_cliente_de_concretadas": [
+    {
+      "categoria": "Oferta en vivo",
+      "clientes": 351,
+      "con_vpp_si": 113,
+      "pct_de_concretadas": 29.7
+    },
+    {
+      "categoria": "Muy Alta",
+      "clientes": 283,
+      "con_vpp_si": 186,
+      "pct_de_concretadas": 23.9
+    },
+    {
+      "categoria": "Alta",
+      "clientes": 177,
+      "con_vpp_si": 97,
+      "pct_de_concretadas": 15.0
+    },
+    {
+      "categoria": "Media",
+      "clientes": 124,
+      "con_vpp_si": 72,
+      "pct_de_concretadas": 10.5
+    },
+    {
+      "categoria": "Media Alta",
+      "clientes": 90,
+      "con_vpp_si": 53,
+      "pct_de_concretadas": 7.6
+    },
+    {
+      "categoria": "Muy Baja",
+      "clientes": 64,
+      "con_vpp_si": 35,
+      "pct_de_concretadas": 5.4
+    },
+    {
+      "categoria": "Media Baja",
+      "clientes": 53,
+      "con_vpp_si": 23,
+      "pct_de_concretadas": 4.5
+    },
+    {
+      "categoria": "Baja",
+      "clientes": 25,
+      "con_vpp_si": 13,
+      "pct_de_concretadas": 2.1
+    },
+    {
+      "categoria": "Sin dato",
+      "clientes": 15,
+      "con_vpp_si": 4,
+      "pct_de_concretadas": 1.3
+    }
+  ],
+  "categoria_cliente_x_linea": [
+    {
+      "categoria": "Oferta en vivo",
+      "nuevos": 143,
+      "usados": 208,
+      "total": 351
+    },
+    {
+      "categoria": "Muy Alta",
+      "nuevos": 136,
+      "usados": 147,
+      "total": 283
+    },
+    {
+      "categoria": "Alta",
+      "nuevos": 75,
+      "usados": 102,
+      "total": 177
+    },
+    {
+      "categoria": "Media",
+      "nuevos": 53,
+      "usados": 71,
+      "total": 124
+    },
+    {
+      "categoria": "Media Alta",
+      "nuevos": 36,
+      "usados": 54,
+      "total": 90
+    },
+    {
+      "categoria": "Muy Baja",
+      "nuevos": 29,
+      "usados": 35,
+      "total": 64
+    },
+    {
+      "categoria": "Media Baja",
+      "nuevos": 22,
+      "usados": 31,
+      "total": 53
+    },
+    {
+      "categoria": "Baja",
+      "nuevos": 9,
+      "usados": 16,
+      "total": 25
+    },
+    {
+      "categoria": "Sin dato",
+      "nuevos": 12,
+      "usados": 3,
+      "total": 15
+    }
+  ],
+  "origen_venta_de_concretadas": [
+    {
+      "origen": "SALON",
+      "autos_vendidos": 992,
+      "con_vpp_si": 493,
+      "pct_de_concretadas": 83.9
+    },
+    {
+      "origen": "SITIO WEB - PROPIO",
+      "autos_vendidos": 86,
+      "con_vpp_si": 43,
+      "pct_de_concretadas": 7.3
+    },
+    {
+      "origen": "SITIO WEB - MARCA",
+      "autos_vendidos": 30,
+      "con_vpp_si": 14,
+      "pct_de_concretadas": 2.5
+    },
+    {
+      "origen": "RRSS EJECUTIVO VTA",
+      "autos_vendidos": 23,
+      "con_vpp_si": 17,
+      "pct_de_concretadas": 1.9
+    },
+    {
+      "origen": "SITIO WEB - MARKETPLACE",
+      "autos_vendidos": 19,
+      "con_vpp_si": 8,
+      "pct_de_concretadas": 1.6
+    },
+    {
+      "origen": "RRSS",
+      "autos_vendidos": 6,
+      "con_vpp_si": 3,
+      "pct_de_concretadas": 0.5
+    },
+    {
+      "origen": "RRSS - INSTAGRAM",
+      "autos_vendidos": 6,
+      "con_vpp_si": 4,
+      "pct_de_concretadas": 0.5
+    },
+    {
+      "origen": "SITIO-WEB-MARKETPLACE",
+      "autos_vendidos": 5,
+      "con_vpp_si": 5,
+      "pct_de_concretadas": 0.4
+    },
+    {
+      "origen": "RRSS - FACEBOOK",
+      "autos_vendidos": 4,
+      "con_vpp_si": 2,
+      "pct_de_concretadas": 0.3
+    },
+    {
+      "origen": "CAMPAÑA ADS",
+      "autos_vendidos": 3,
+      "con_vpp_si": 1,
+      "pct_de_concretadas": 0.3
+    },
+    {
+      "origen": "RRSS-FACEBOOK",
+      "autos_vendidos": 3,
+      "con_vpp_si": 2,
+      "pct_de_concretadas": 0.3
+    },
+    {
+      "origen": "DIGITAL EJECUTIVO VTA",
+      "autos_vendidos": 2,
+      "con_vpp_si": 1,
+      "pct_de_concretadas": 0.2
+    },
+    {
+      "origen": "CAMPAÑA",
+      "autos_vendidos": 1,
+      "con_vpp_si": 1,
+      "pct_de_concretadas": 0.1
+    },
+    {
+      "origen": "SITIO - MARCA",
+      "autos_vendidos": 1,
+      "con_vpp_si": 1,
+      "pct_de_concretadas": 0.1
+    },
+    {
+      "origen": "Web Toyota",
+      "autos_vendidos": 1,
+      "con_vpp_si": 1,
+      "pct_de_concretadas": 0.1
+    }
+  ]
+}

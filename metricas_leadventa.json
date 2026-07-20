@@ -1,0 +1,110 @@
+{
+  "total_compras_lv": 106134,
+  "total_con_tasacion": 8550,
+  "tasa_con_tasacion_pct": 8.06,
+  "metodo_match": {
+    "RUT": 419,
+    "Telefono": 7305,
+    "Correo": 826
+  },
+  "dias_compra_a_leadventa": {
+    "mediana": -6.0,
+    "promedio": -24.472280701754386,
+    "compra_antes_count": 6281,
+    "compra_despues_count": 2269
+  },
+  "nuevos_vs_usados_con_tasacion": [
+    {
+      "linea": "NUEVOS",
+      "leads": 4273,
+      "pct_de_leads_compra": 4.03
+    },
+    {
+      "linea": "Sin dato",
+      "leads": 4,
+      "pct_de_leads_compra": 0.0
+    },
+    {
+      "linea": "USADOS",
+      "leads": 4273,
+      "pct_de_leads_compra": 4.03
+    }
+  ],
+  "origen_con_tasacion": [
+    {
+      "origen": "SITIO WEB - PROPIO",
+      "leads": 3901,
+      "pct_de_leads_compra": 3.68
+    },
+    {
+      "origen": "SITIO WEB - MARCA",
+      "leads": 2478,
+      "pct_de_leads_compra": 2.33
+    },
+    {
+      "origen": "SITIO WEB - MARKETPLACE",
+      "leads": 1297,
+      "pct_de_leads_compra": 1.22
+    },
+    {
+      "origen": "CAMPAÑA ADS",
+      "leads": 249,
+      "pct_de_leads_compra": 0.23
+    },
+    {
+      "origen": "SALON",
+      "leads": 166,
+      "pct_de_leads_compra": 0.16
+    },
+    {
+      "origen": "CAMPAÑAS",
+      "leads": 113,
+      "pct_de_leads_compra": 0.11
+    },
+    {
+      "origen": "CONTACT CENTER",
+      "leads": 107,
+      "pct_de_leads_compra": 0.1
+    },
+    {
+      "origen": "RRSS EJECUTIVO VTA",
+      "leads": 87,
+      "pct_de_leads_compra": 0.08
+    },
+    {
+      "origen": "Sin dato",
+      "leads": 32,
+      "pct_de_leads_compra": 0.03
+    },
+    {
+      "origen": "RRSS",
+      "leads": 30,
+      "pct_de_leads_compra": 0.03
+    },
+    {
+      "origen": "Eventos",
+      "leads": 25,
+      "pct_de_leads_compra": 0.02
+    },
+    {
+      "origen": "RRSS - FACEBOOK",
+      "leads": 22,
+      "pct_de_leads_compra": 0.02
+    },
+    {
+      "origen": "DIGITAL EJECUTIVO VTA",
+      "leads": 15,
+      "pct_de_leads_compra": 0.01
+    },
+    {
+      "origen": "RRSS-FACEBOOK",
+      "leads": 10,
+      "pct_de_leads_compra": 0.01
+    },
+    {
+      "origen": "RRSS - INSTAGRAM",
+      "leads": 3,
+      "pct_de_leads_compra": 0.0
+    }
+  ]
+}
